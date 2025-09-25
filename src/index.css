@@ -1,0 +1,100 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.todo {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 350px;
+  text-align: center;
+}
+
+.todo h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+.todo input {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  margin-right: 10px;
+  transition: border 0.2s;
+}
+
+.todo input:focus {
+  border-color: #74b9ff;
+}
+
+.todo button {
+  padding: 10px 15px;
+  background: #74b9ff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.todo button:hover {
+  background: #0984e3;
+}
+
+.tasks {
+  background: #f9f9f9;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.tasks:hover {
+  transform: scale(1.02);
+  background: #f1f1f1;
+}
+
+.tasks h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+  text-align: left;
+  flex: 1;
+}
+
+.tasks button {
+  padding: 6px 12px;
+  background: #ff6b6b;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.tasks button:hover {
+  background: #d63031;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+}
